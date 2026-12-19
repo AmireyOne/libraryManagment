@@ -1,0 +1,8 @@
+customtkinter
+sqlalchemy
+jdatetime
+pyodbc
+messagebox
+datetime
+pillow
+CTkMenubar
